@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Registration Form</h2>
+
+    <input type="text" id="name" placeholder="Name">
+
+    <input type="email" id="email" placeholder="Email Address">
+
+    <input type="text" id="country" placeholder="Country">
+
+    <input type="tel" id="phone" placeholder="Phone Number">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <div class="checkbox">
+        <input type="checkbox" onclick="togglePassword()">
+        <span>Show Password</span>
+    </div>
+
+    <button onclick="signup()">CREATE ACCOUNT</button>
+
+    <p>
+        Already have an account?
+        <a href="login.html">Sign In</a>
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
